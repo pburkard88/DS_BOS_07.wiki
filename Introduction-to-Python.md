@@ -98,7 +98,7 @@ Pandas is a Python library for data analysis that resembles the tools available 
 ```Python
 import pandas as pd
 
-data = pd.read_csv('538model/data/2012_poll_data_states.csv', sep='\t')
+data = pd.read_csv('https://github.com/pburkard88/DS_BOS_07/Data/538model/data/2012_poll_data_states.csv', sep='\t')
 #Get a preview of the first six rows
 data.head()
 ```
