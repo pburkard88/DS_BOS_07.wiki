@@ -51,13 +51,13 @@ Download and set up MySQL server Open-source SQL DB:
 
 [MySQL Download](http://dev.mysql.com/downloads/mysql/)
 
-[MySQL Installation](http://dev.mysql.com/doc/refman/5.6/en/installing.html)
+[MySQL Installation](http://dev.mysql.com/doc/refman/5.7/en/installing.html)
 
 Download and set up MySQL Workbench: 
 
 [MySQL Workbench Download](http://dev.mysql.com/downloads/workbench/)
 
-Use [this script](https://github.com/ga-students/DS_BOS_04/blob/master/Lesson02/BDB-sql-2009-11-25.sql.zip) in the manner described [here](http://sabernerd.blogspot.com/2010/10/setting-up-database.html) to load all of the [Lahman Baseball Dataset](http://seanlahman.com/files/database/lahman-csv_2014-02-14.zip) into a MySQL DB.
+Use [this script](https://github.com/pburkard88/DS_BOS_07/blob/master/Lessons/Lesson02/BDB-sql-2009-11-25.sql.zip) in the manner described [here](http://sabernerd.blogspot.com/2010/10/setting-up-database.html) to load all of the [Lahman Baseball Dataset](http://seanlahman.com/files/database/lahman-csv_2014-02-14.zip) into a MySQL DB.
 
 
 Use the appropriate SQL query to find all of the Triple Crown (Award) winners ever in Major League Baseball.  Return this list ordered in descending order first by batting average, then by RBIs, then by home runs.
