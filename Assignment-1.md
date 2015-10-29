@@ -11,7 +11,7 @@ Download and set up MySQL Workbench:
 
 * [MySQL Workbench Download](http://dev.mysql.com/downloads/workbench/)
 
-Download and load the Baseball DB:
+Download the Baseball DB and import the schema:
 
 * Download and unzip [this script](https://github.com/pburkard88/DS_BOS_06/raw/master/Lessons/Lesson02/BDB-sql-2009-11-25.sql.zip) 
 
