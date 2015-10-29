@@ -3,15 +3,27 @@
 
 Download and set up MySQL server Open-source SQL DB:
 
-[MySQL Download](http://dev.mysql.com/downloads/mysql/)
+* [MySQL Download](http://dev.mysql.com/downloads/mysql/)
 
-[MySQL Installation](http://dev.mysql.com/doc/refman/5.6/en/installing.html)
+* [MySQL Installation](http://dev.mysql.com/doc/refman/5.6/en/installing.html)
 
 Download and set up MySQL Workbench: 
 
-[MySQL Workbench Download](http://dev.mysql.com/downloads/workbench/)
+* [MySQL Workbench Download](http://dev.mysql.com/downloads/workbench/)
 
-Use [this script](https://github.com/pburkard88/DS_BOS_06/raw/master/Lessons/Lesson02/BDB-sql-2009-11-25.sql.zip) in the manner described [here](http://sabernerd.blogspot.com/2010/10/setting-up-database.html) to load all of the [Lahman Baseball Dataset](http://www.seanlahman.com/baseball-archive/statistics/) into a MySQL DB.
+Download and load the Baseball DB:
+
+* Download and unzip [this script](https://github.com/pburkard88/DS_BOS_06/raw/master/Lessons/Lesson02/BDB-sql-2009-11-25.sql.zip) 
+
+* Open MySQL Workbench and connect your local DB (localhost)
+
+* File -> Run SQL Script...
+
+* Select the BDB-sql-2009-11-25.sql file you unzipped, and enter 'baseball' as the Default Schema Name.
+
+* Click Run
+
+* Once the script is done running, click on the small refresh icon next to SCHEMAS on the left sidebar of MySQL Workbench.  You should now see the baseball schema (database), complete with all its tables.
 
 ##Queries
 Use the appropriate SQL queries to find answers to the following questions:
